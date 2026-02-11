@@ -9,7 +9,6 @@ import {
 
 export default function App() {
   return (
-    //<SafeAreaView style={styles.container}>
       <ScrollView contentContainerStyle={styles.scrollView}>
         
         {/* Profile Utama */}
@@ -63,7 +62,6 @@ export default function App() {
         </View>
 
       </ScrollView>
-    //</SafeAreaView>
   );
 }
 
